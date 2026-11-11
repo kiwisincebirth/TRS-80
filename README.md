@@ -2,9 +2,14 @@
 Tandy TRS-80 Resources
 
 ## TRS-80 Model 1k
-My evolved Trs-80 Model I main board, and related resources
+My evolved TRS-80 Model I main board, and related resources
 
 * [TRS-80-MODEL-1-K](https://github.com/kiwisincebirth/TRS-80-MODEL-1-K)
+
+## TRS-80 Model 1 65% Keyboard
+My TRS-80 Model I Modern 65% ANSI keyboard, works with any Model 1.
+
+* [TRS-80-KB](https://github.com/kiwisincebirth/TRS-80-KB)
 
 ## TRS-80 Level 2 Roms
 My collection of buildable ROM source code (with extensions) for Model 1, Model 3, and Dick Smith System-80 clones
@@ -13,7 +18,8 @@ My collection of buildable ROM source code (with extensions) for Model 1, Model 
 * [TRS-80-ROMS Releases](https://github.com/kiwisincebirth/TRS-80-ROMS/releases)
 
 ## TRS-80 kDOS
-A modern operating environment for the TRS-80 Model 1
+A modern operating environment for the TRS-80 Model 1, consisting of the OS itself (kDOS) and the Floppy 90 firmware
 
 * [TRS-80-KDOS](https://github.com/kiwisincebirth/TRS-80-KDO)
 * [TRS-80-KDOS Releases](https://github.com/kiwisincebirth/TRS-80-KDOS/releases)
+* [Floppy 90 Firmware](https://github.com/kiwisincebirth/Floppy90)
