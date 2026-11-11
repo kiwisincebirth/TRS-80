@@ -6,7 +6,15 @@ My evolved TRS-80 Model I main board, and related resources
 
 * [TRS-80-MODEL-1-K](https://github.com/kiwisincebirth/TRS-80-MODEL-1-K)
 
-## TRS-80 Model 1 65% Keyboard
+Some of its added capabilities include
+* CMOS designed machine drawing very little power
+* Onboard 48Kb of RAM in modern SRAM chip
+* SuperMem support for up to 512kB of banked RAM
+* FreHD and Floppy80 internal add on boards for modern storage
+* Paged main ROM and Character ROM's supporting multiple images
+* Onboard Audio amplification, and Joystick port
+
+## TRS-80 Model 1 - 65% Keyboard
 My TRS-80 Model I Modern 65% ANSI keyboard, works with any Model 1.
 
 * [TRS-80-KB](https://github.com/kiwisincebirth/TRS-80-KB)
