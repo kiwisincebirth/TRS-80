@@ -15,11 +15,11 @@ Some of its added capabilities include
 * Onboard Audio amplification, and Joystick port
 
 ## TRS-80 Model 1 - 65% Keyboard
-My TRS-80 Model I Modern 65% ANSI keyboard, works with any Model 1.
+My TRS-80 Model 1 Modern 65% ANSI keyboard, works with any Model 1.
 
 * [TRS-80-KB](https://github.com/kiwisincebirth/TRS-80-KB)
 
-## TRS-80 Level 2 Roms
+## TRS-80 Model 1/3 - Level 2 Roms
 My collection of buildable ROM source code (with extensions) for Model 1, Model 3, and Dick Smith System-80 clones
 
 * [TRS-80-ROMS](https://github.com/kiwisincebirth/TRS-80-roms)
